@@ -1,0 +1,12 @@
+pypdf>=4.0.0
+ragas>=0.2.0
+openai>=1.10.0
+python-dotenv>=1.0.0
+pandas>=2.1.0
+tqdm>=4.66.0
+jinja2>=3.1.0
+langchain-community>=0.2.0
+langchain-ollama>=0.1.0
+langchain-text-splitters>=0.2.0
+langchain-google-genai>=2.0.0
+rapidfuzz>=3.0.0
